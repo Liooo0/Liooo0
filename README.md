@@ -2,15 +2,15 @@
 
 **AI 应用工程师 · 把 LLM 落到真实业务里**
 
-> 在跑的系统：一位个人房东的收租台账（100+ 间房，本地部署、数据不出内网）、装修获客 AI 客服（8 月内测）、自己的求职工作流（近 2,000 次有效投递）。
+> 在跑的系统：一位个人房东的收租台账（100+ 间房，本地部署、数据不出内网）、装修获客 AI 客服（已交付真实客户）、自己的求职工作流（近 2,000 次有效投递）。
 
 ## ⭐ Featured
 
 | 项目 | 一句话 | 亮点与数据 | 技术栈 |
 | --- | --- | --- | --- |
 | 🏠 租赁收租管理系统（私有项目） | 个人房东的收租台账 | 100+ 间房日常在用：租客台账 / 收租打卡 / 水电抄表 / 账单核对；本地部署、数据不出内网、每日自动备份 | Python · Flask · SQLite |
-| 🏗️ [Renovation Bot](https://github.com/Liooo0/renovation-bot) | 装修获客 AI 客服 | 8 月内测：15 组典型/边界用例 + 26 条对话样本，链路跑通；「LLM 只抽取 / 规则引擎打分」确定性设计 | Flask · DeepSeek · 规则引擎 · 钉钉 |
-| 🎯 AI 求职工作流 · [投递引擎](https://github.com/Liooo0/job-hunter) / [浏览器扩展](https://github.com/Liooo0/boss-zhipin-helper) / [数据看板](https://github.com/Liooo0/jobintel-dashboard) | 从投递到复盘的自建工作流 | 近 2,000 次有效投递 · 4.7 万条岗位判定记录 · 纯规则引擎零 Token 打分 · 627 项回归测试 · 限速与熔断 | Python · Chrome MV3 · FastAPI · SQLite |
+| 🏗️ [Renovation Bot](https://github.com/Liooo0/renovation-bot) | 装修获客 AI 客服 | 已交付真实客户：15 组典型/边界用例 + 26 条对话样本；「LLM 只抽取 / 规则引擎打分」确定性设计 | Flask · DeepSeek · 规则引擎 · 钉钉 |
+| 🎯 AI 求职工作流 · [投递引擎](https://github.com/Liooo0/job-hunter) / [浏览器扩展](https://github.com/Liooo0/boss-zhipin-helper) / [数据看板](https://github.com/Liooo0/jobintel-dashboard) | 从投递到复盘的自建工作流 | ⚡ [60 秒免登录评分体验](https://github.com/Liooo0/job-hunter/releases/tag/v1.0.0)（`pip install jobhunter-engine`，零依赖零 LLM）· 近 2,000 次有效投递 · 4.7 万条岗位判定记录 · 纯规则引擎零 Token 打分 · 627 项回归测试 · 限速与熔断 | Python · Chrome MV3 · FastAPI · SQLite |
 | ⚔️ [LLM Arena](https://github.com/Liooo0/llm-arena) | 模型双盲评测与选型平台 | 181 条真实模型回答对战 · 产出选型报告与成本延迟画像 | FastAPI · asyncio · SQLite |
 | 🖥️ [LioDesktop](https://github.com/Liooo0/liodesktop) | 桌面 AI 工作台 | 资讯雷达 + 传闻核验 + 多供应商 LLM 聚合问答 | Python · pywebview · Flask · SQLite |
 
