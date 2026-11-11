@@ -21,6 +21,7 @@
 | 🏎️ [FL5 3D Cutaway](https://github.com/Liooo0/lio-fl5-3d) | Civic Type-R FL5 交互式 3D 透视展示 (Three.js) |
 | 🐋 [Whale Abyss](https://github.com/Liooo0/whale-abyss) | 深海声呐弹幕幸存者 HTML5 小游戏，纯原生 JS |
 | 📸 [Photo Portfolio](https://github.com/Liooo0/lio-photo-portfolio) | 摄影作品集：延时 / 日出 / 星空 |
+| 🎯 [Job Fit Skill](https://github.com/Liooo0/job-fit-skill) | Agent Skill：贴简历+JD → 确定性引擎出五维匹配分/缺口/面试追问（零 LLM 打分，CI 三版本复现背书） |
 | 📝 [博客](https://liooo0.github.io/lio-blog/) | 项目复盘与技术笔记（Astro） |
 
 ## 🧰 技能
