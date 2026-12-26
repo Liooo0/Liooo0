@@ -34,6 +34,20 @@
 
 ---
 
+## 🛠️ AI 工程基础设施（纯 Python 标准库 · 零依赖）
+
+> 以下 5 个工具全部从日常多 Agent / 本地算力协作生产环境中提炼并脱敏开源，均通过 `python -S` 零第三方依赖隔离验证与 Python 3.11–3.13 多版本 CI。
+
+| 项目 | 定位 | 工程亮点与实测数据 | CI & 版本 |
+| :--- | :--- | :--- | :---: |
+| 🗂️ [**teamq**](https://github.com/Liooo0/teamq) | 跨工具多 Agent 共享任务板 | 单写者 daemon + SQLite WAL + Unix Socket RPC + Fencing Token + 目录/资源租约冲突拦截 + 8+1 状态机；**20 项端到端验收测试** | [![CI](https://github.com/Liooo0/teamq/actions/workflows/ci.yml/badge.svg)](https://github.com/Liooo0/teamq/actions/workflows/ci.yml)<br>[`v1.0.0`](https://github.com/Liooo0/teamq/releases/tag/v1.0.0) |
+| 🛡️ [**public-repo-guard**](https://github.com/Liooo0/public-repo-guard) | 开源发布前 5 层隐私/密钥门禁 | 密钥正则 / 高熵 / 绝对路径 / 敏感文件 / 私有 PII 摘要 5 层门禁 + Git Hooks 自动拦截（暂存区 / 全历史 / 公开仓扫描）；**17 项测试 + 自检 PASS** | [![CI](https://github.com/Liooo0/public-repo-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/Liooo0/public-repo-guard/actions/workflows/ci.yml)<br>[`v2.0.0`](https://github.com/Liooo0/public-repo-guard/releases/tag/v2.0.0) |
+| 🔁 [**agent-verify-loop**](https://github.com/Liooo0/agent-verify-loop) | 无监督 Agent 验证闭环外框 | `setsid` 独立进程组强杀防孙子进程泄漏 + 4 MiB 有界输出防 OOM + 失败签名/指标停滞早停 + JSONL 审计日志；**5 项单测** | [![CI](https://github.com/Liooo0/agent-verify-loop/actions/workflows/ci.yml/badge.svg)](https://github.com/Liooo0/agent-verify-loop/actions/workflows/ci.yml)<br>[`v5.0.0`](https://github.com/Liooo0/agent-verify-loop/releases/tag/v5.0.0) |
+| 🎮 [**comfy-gpuq**](https://github.com/Liooo0/comfy-gpuq) | 本地 ComfyUI 单写者 GPU 队列 | `fcntl` 独占锁解决多会话并发抢卡换模型 OOM + SSH 自动隧道管理 + 中断自动重排 + 多节点状态汇总；**4 项离线单测** | [![CI](https://github.com/Liooo0/comfy-gpuq/actions/workflows/ci.yml/badge.svg)](https://github.com/Liooo0/comfy-gpuq/actions/workflows/ci.yml)<br>[`v1.0.0`](https://github.com/Liooo0/comfy-gpuq/releases/tag/v1.0.0) |
+| 📬 [**ai-rss-mailer**](https://github.com/Liooo0/ai-rss-mailer) | 极简自托管 AI 每日资讯简报 | OPML 订阅源 + 零依赖 RSS/Atom/JSON Feed 抓取 + OpenAI 兼容模型摘要 + SMTP HTML 邮件推送与幂等去重；**6 项离线单测** | [![CI](https://github.com/Liooo0/ai-rss-mailer/actions/workflows/ci.yml/badge.svg)](https://github.com/Liooo0/ai-rss-mailer/actions/workflows/ci.yml)<br>[`v1.0.0`](https://github.com/Liooo0/ai-rss-mailer/releases/tag/v1.0.0) |
+
+---
+
 ## 🏭 真实业务交付（私有生产系统）
 
 > 以下系统涉及真实租客、客户业务或个人求职数据，遵循「业务隐私不出本地」原则保持私有仓库。
@@ -57,6 +71,9 @@ git clone https://github.com/Liooo0/beatsync-openfilm.git && cd beatsync-openfil
 
 # 3. 求职决策仪表盘（内置 1200 行脱敏 Demo DB，一键启动四页看板）
 git clone https://github.com/Liooo0/jobintel-dashboard.git && cd jobintel-dashboard && docker compose up --build
+
+# 4. 开源发布前 5 层隐私与密钥门禁（零依赖，对仓库 HEAD 立即自检）
+git clone https://github.com/Liooo0/public-repo-guard.git && cd public-repo-guard && python3 public_repo_guard.py --mode=head --path .
 ```
 
 ---
@@ -110,7 +127,7 @@ git clone https://github.com/Liooo0/jobintel-dashboard.git && cd jobintel-dashbo
 
 ## 🧰 技术栈与工程习惯
 
-- **后端与数据**：Python · FastAPI · Flask · asyncio · SQLite（只读分离 / 契约校验）· Docker
+- **后端与数据**：Python · FastAPI · Flask · asyncio · SQLite（WAL 单写者 / 只读分离 / 契约校验）· Unix Socket RPC · Docker
 - **AI 应用工程**：多供应商 LLM 接入（DeepSeek / Qwen / GLM / Kimi / Ollama）· LLM 抽取 + 规则打分分层架构 · 模型评测（Elo / 双盲 / LLM Judge / TTFT·TPS）· Agent Skill 设计
 - **客户端与可视化**：Chrome Extension MV3 · pywebview 桌面应用 · 原生前端零构建 · 自研 SVG 图表 · Three.js / HTML5 Canvas
 - **工程质量**：pytest / `node --test` · ruff · GitHub Actions 多版本 CI & 容器冒烟 · 敏感数据与密钥隔离门禁
