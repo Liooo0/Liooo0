@@ -9,6 +9,7 @@
   <a href="https://liooo0.github.io/lio-fl5-3d/"><img src="https://img.shields.io/badge/3D_Demo-FL5_Cutaway-dc2626?style=flat-square&logo=threedotjs&logoColor=white" alt="FL5 3D"></a>
   <a href="https://liooo0.github.io/lio-photo-portfolio/"><img src="https://img.shields.io/badge/Photography-十三帧画廊-0f172a?style=flat-square" alt="Photography"></a>
   <a href="https://liooo0.github.io/whale-abyss/"><img src="https://img.shields.io/badge/Play-深潜声呐_H5-0284c7?style=flat-square" alt="Whale Abyss"></a>
+  <a href="https://liooo0.github.io/almanac-offline/"><img src="https://img.shields.io/badge/App-纯离线择吉万年历-0f766e?style=flat-square" alt="Almanac Offline"></a>
 </p>
 
 </div>
@@ -45,6 +46,18 @@
 | 🔁 [**agent-verify-loop**](https://github.com/Liooo0/agent-verify-loop) | 无监督 Agent 验证闭环外框 | `setsid` 独立进程组强杀防孙子进程泄漏 + 4 MiB 有界输出防 OOM + 失败签名/指标停滞早停 + JSONL 审计日志；**5 项单测** | [![CI](https://github.com/Liooo0/agent-verify-loop/actions/workflows/ci.yml/badge.svg)](https://github.com/Liooo0/agent-verify-loop/actions/workflows/ci.yml)<br>[`v5.0.0`](https://github.com/Liooo0/agent-verify-loop/releases/tag/v5.0.0) |
 | 🎮 [**comfy-gpuq**](https://github.com/Liooo0/comfy-gpuq) | 本地 ComfyUI 单写者 GPU 队列 | `fcntl` 独占锁解决多会话并发抢卡换模型 OOM + SSH 自动隧道管理 + 中断自动重排 + 多节点状态汇总；**4 项离线单测** | [![CI](https://github.com/Liooo0/comfy-gpuq/actions/workflows/ci.yml/badge.svg)](https://github.com/Liooo0/comfy-gpuq/actions/workflows/ci.yml)<br>[`v1.0.0`](https://github.com/Liooo0/comfy-gpuq/releases/tag/v1.0.0) |
 | 📬 [**ai-rss-mailer**](https://github.com/Liooo0/ai-rss-mailer) | 极简自托管 AI 每日资讯简报 | OPML 订阅源 + 零依赖 RSS/Atom/JSON Feed 抓取 + OpenAI 兼容模型摘要 + SMTP HTML 邮件推送与幂等去重；**6 项离线单测** | [![CI](https://github.com/Liooo0/ai-rss-mailer/actions/workflows/ci.yml/badge.svg)](https://github.com/Liooo0/ai-rss-mailer/actions/workflows/ci.yml)<br>[`v1.0.0`](https://github.com/Liooo0/ai-rss-mailer/releases/tag/v1.0.0) |
+
+---
+
+## ⚡ 创意应用与媒体工作流工具
+
+| 项目 | 定位 | 工程亮点与实测数据 | CI & 版本 |
+| :--- | :--- | :--- | :---: |
+| 🐳 [**fish-pet**](https://github.com/Liooo0/fish-pet) | 本地语音 AI 桌宠 | 本地 `faster-whisper` ASR → OpenAI 兼容流式 LLM（支持思考气泡）→ `edge-tts` 语音播报 + 原创 SVG 桌宠；**54 项自动化测试**（含 42 项前端轮次隔离单测） | [![CI](https://github.com/Liooo0/fish-pet/actions/workflows/ci.yml/badge.svg)](https://github.com/Liooo0/fish-pet/actions/workflows/ci.yml)<br>[`v1.0.0`](https://github.com/Liooo0/fish-pet/releases/tag/v1.0.0) |
+| 📅 [**almanac-offline**](https://github.com/Liooo0/almanac-offline) | 纯离线择吉万年历（1900–2099） | 单文件离线 HTML + 生辰命理/择日规则引擎 + `.ics` 十年展开导出 + 零依赖 LWW 局域网同步与 Docker；[**在线使用 ↗**](https://liooo0.github.io/almanac-offline/) · **96 项测试** | [![CI](https://github.com/Liooo0/almanac-offline/actions/workflows/ci.yml/badge.svg)](https://github.com/Liooo0/almanac-offline/actions/workflows/ci.yml)<br>[`v1.0.0`](https://github.com/Liooo0/almanac-offline/releases/tag/v1.0.0) |
+| 📸 [**photo-weather-agent**](https://github.com/Liooo0/photo-weather-agent) | 摄影天气评估与机位推荐 Agent | Open-Meteo 气象规则打分（日出/日落/蓝调时刻）+ 50 精选机位 5km 朝向匹配 + 大风扣分 + 可选 LLM 口语建议静默降级 + Flask API/H5/小程序模板；**8 组离线测试** | [![CI](https://github.com/Liooo0/photo-weather-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/Liooo0/photo-weather-agent/actions/workflows/ci.yml)<br>[`v1.0.0`](https://github.com/Liooo0/photo-weather-agent/releases/tag/v1.0.0) |
+| 🖼️ [**lan-image-wall**](https://github.com/Liooo0/lan-image-wall) | 局域网 AI 产物审片墙 | **纯 Python 标准库（零依赖）**：本地目录直扫 + 剪贴板快传去重 + Lightroom 风格 P/X 选片与稳定编号 + 灯箱缩放 + 可选远端 SSH Range 视频流式播放；**4 项离线测试** | [![CI](https://github.com/Liooo0/lan-image-wall/actions/workflows/ci.yml/badge.svg)](https://github.com/Liooo0/lan-image-wall/actions/workflows/ci.yml)<br>[`v1.0.0`](https://github.com/Liooo0/lan-image-wall/releases/tag/v1.0.0) |
+| 🎞️ [**auto-edit-openfilm**](https://github.com/Liooo0/auto-edit-openfilm) | 确定性自动粗剪与包装引擎 | 决策层/执行层分离：独立 BGM 能量踩点规划 + OpenFilm 帧制时间线导出 + Pillow 花字/字幕/封面渲染 + 7 种 CC0 程序化音效 + FFmpeg 闪避混音与响度 QC；**13 项测试** | [![CI](https://github.com/Liooo0/auto-edit-openfilm/actions/workflows/ci.yml/badge.svg)](https://github.com/Liooo0/auto-edit-openfilm/actions/workflows/ci.yml)<br>[`v1.0.0`](https://github.com/Liooo0/auto-edit-openfilm/releases/tag/v1.0.0) |
 
 ---
 
